@@ -1,36 +1,36 @@
-# BAI 4: Liem chinh hoc thuat va Kiem chung dau ra
+# BÀI 4: Liêm chính học thuật và Kiểm chứng đầu ra
 
-## 1. Dap an lua chon
+## 1. Đáp án lựa chọn
 
-Phuong an dung nhat la: B.
+Phương án đúng nhất là: B.
 
-## 2. Lap luan ly do chon phuong an B
+## 2. Lập luận lý do chọn phương án B
 
-Phuong an B the hien dung trach nhiem hoc thuat cua nguoi hoc vi sinh vien khong sao chep nguyen van ket qua AI ma biet kiem chung, phan bien va cai thien dau ra. AI co the sinh code chay duoc trong mot so test don gian, nhung dieu do khong dong nghia voi viec code dung ve mat ky thuat trong bai toan tai chinh.
+Phương án B thể hiện đúng trách nhiệm học thuật của người học vì sinh viên không sao chép nguyên văn kết quả AI mà biết kiểm chứng, phản biện và cải thiện đầu ra. AI có thể sinh code chạy được trong một số test đơn giản, nhưng điều đó không đồng nghĩa với việc code đúng về mặt kỹ thuật trong bài toán tài chính.
 
-Trong Java, `double` va `float` la kieu so thuc dau phay dong nhi phan. Chung khong bieu dien chinh xac nhieu gia tri thap phan nhu 0.1, 0.2 hoac cac ty le lai suat nho. Voi bai toan tinh tien lai tiet kiem luy tien, sai so co the bi tich luy qua nhieu thang. Trong moi truong tai chinh, sai so tien te la rui ro nghiem trong, khong the bo qua chi vi bai tap test voi so nguyen don gian van qua.
+Trong Java, `double` và `float` là kiểu số thực dấu phẩy động nhị phân. Chúng không biểu diễn chính xác nhiều giá trị thập phân như 0.1, 0.2 hoặc các tỷ lệ lãi suất nhỏ. Với bài toán tính tiền lãi tiết kiệm lũy tiến, sai số có thể bị tích lũy qua nhiều tháng. Trong môi trường tài chính, sai số tiền tệ là rủi ro nghiêm trọng, không thể bỏ qua chỉ vì bài tập test với số nguyên đơn giản vẫn qua.
 
-Phuong an B dung hon vi sinh vien nhan ra rui ro, tu tra cuu tai lieu Java chinh thuc va chon `BigDecimal`, mot lop phu hop hon cho phep tinh thap phan can do chinh xac va che do lam tron ro rang. Theo tai lieu Java, `BigDecimal` cho phep kiem soat hanh vi lam tron, con `RoundingMode` quy dinh cach xu ly khi phep tinh can loai bo phan le.
+Phương án B đúng hơn vì sinh viên nhận ra rủi ro, tự tra cứu tài liệu Java chính thức và chọn `BigDecimal`, một lớp phù hợp hơn cho phép tính thập phân cần độ chính xác và chế độ làm tròn rõ ràng. Theo tài liệu Java, `BigDecimal` cho phép kiểm soát hành vi làm tròn, còn `RoundingMode` quy định cách xử lý khi phép tính cần loại bỏ phần lẻ.
 
-Tai lieu tham khao chinh thuc:
+Tài liệu tham khảo chính thức:
 
 - Oracle Java `BigDecimal`: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/BigDecimal.html
 - Oracle Java `RoundingMode`: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/math/RoundingMode.html
 
-Ngoai ra, phuong an B con yeu cau viet ham `main` de kiem thu voi gia tri bien nhu so tien lon, lai suat nho va so thang dai. Day la hanh vi quan trong cua nguoi hoc khi lam viec voi AI: AI la cong cu ho tro, con nguoi van phai dong vai tro kiem duyet vien cuoi cung truoc khi nop bai.
+Ngoài ra, phương án B còn yêu cầu viết hàm `main` để kiểm thử với giá trị biên như số tiền lớn, lãi suất nhỏ và số tháng dài. Đây là hành vi quan trọng của người học khi làm việc với AI: AI là công cụ hỗ trợ, còn con người vẫn phải đóng vai trò kiểm duyệt viên cuối cùng trước khi nộp bài.
 
-## 3. Phan tich phuong an A
+## 3. Phân tích phương án A
 
-Phuong an A khong dung vi sao chep nguyen van code AI ma khong kiem chung. Viec he thong test tu dong cua truong chay qua voi du lieu don gian khong co nghia la code dat chuan ky thuat. Test co the chua bao phu truong hop lai suat thap phan, so thang dai, so tien lon hoac yeu cau lam tron tien te.
+Phương án A không đúng vì sao chép nguyên văn code AI mà không kiểm chứng. Việc hệ thống test tự động của trường chạy qua với dữ liệu đơn giản không có nghĩa là code đạt chuẩn kỹ thuật. Test có thể chưa bao phủ trường hợp lãi suất thập phân, số tháng dài, số tiền lớn hoặc yêu cầu làm tròn tiền tệ.
 
-Hanh vi nay vi pham tinh than liem chinh hoc thuat vi nguoi hoc khong thuc su hieu rui ro cua loi giai, khong kiem tra lai dau ra cua AI va dua len bai nop mot ket qua co the sai trong thuc te. Neu AI khang dinh code dung nhung nguoi hoc khong tu xac minh, trach nhiem van thuoc ve nguoi nop bai.
+Hành vi này vi phạm tinh thần liêm chính học thuật vì người học không thực sự hiểu rủi ro của lời giải, không kiểm tra lại đầu ra của AI và đưa lên bài nộp một kết quả có thể sai trong thực tế. Nếu AI khẳng định code đúng nhưng người học không tự xác minh, trách nhiệm vẫn thuộc về người nộp bài.
 
-## 4. Phan tich phuong an C
+## 4. Phân tích phương án C
 
-Phuong an C con sai hon ve mat ky thuat. Doi `double` thanh `float` khong giai quyet van de sai so thap phan ma con lam mat do chinh xac nhieu hon, vi `float` co do chinh xac thap hon `double`. Ly do "tiet kiem bo nho" khong phu hop voi bai toan tai chinh, noi tinh dung dan va kha nang lam tron minh bach quan trong hon vai byte bo nho.
+Phương án C còn sai hơn về mặt kỹ thuật. Đổi `double` thành `float` không giải quyết vấn đề sai số thập phân mà còn làm mất độ chính xác nhiều hơn, vì `float` có độ chính xác thấp hơn `double`. Lý do "tiết kiệm bộ nhớ" không phù hợp với bài toán tài chính, nơi tính đúng đắn và khả năng làm tròn minh bạch quan trọng hơn vài byte bộ nhớ.
 
-Phuong an C cung the hien thai do hoc tap khong nghiem tuc vi bo qua viec tra cuu va kiem chung. Khi bai toan lien quan den tien, sinh vien can ap dung tieu chuan ky thuat thuc te, ke ca khi day chi la bai tap tren lop.
+Phương án C cũng thể hiện thái độ học tập không nghiêm túc vì bỏ qua việc tra cứu và kiểm chứng. Khi bài toán liên quan đến tiền, sinh viên cần áp dụng tiêu chuẩn kỹ thuật thực tế, kể cả khi đây chỉ là bài tập trên lớp.
 
-## 5. Ket luan
+## 5. Kết luận
 
-Can chon phuong an B vi day la cach lam dung voi vai tro cua nguoi hoc khi su dung AI: biet nghi ngo, biet tra cuu, biet sua prompt, biet chon giai phap ky thuat phu hop va biet tu kiem thu truoc khi nop.
+Cần chọn phương án B vì đây là cách làm đúng với vai trò của người học khi sử dụng AI: biết nghi ngờ, biết tra cứu, biết sửa prompt, biết chọn giải pháp kỹ thuật phù hợp và biết tự kiểm thử trước khi nộp.
